@@ -54,4 +54,5 @@ The snippet above stays copy-paste simple. Before you ship, a few **required** s
 
 ## Further reading
 
+- [Pricing Rollout Dashboard — Backend Metrics for Cron Jobs and Recovery](docs/pricing-rollout-dashboard-backend-metrics-for-cro-518lyr.md)
 - [Notification Rollback Evidence from Batch Ingestion into a Hosted KPI Dashboard API](docs/notification-rollback-evidence-from-batch-ingesti-bku4tb.md)
